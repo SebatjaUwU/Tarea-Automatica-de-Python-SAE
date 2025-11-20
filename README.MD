@@ -1,0 +1,2 @@
+📌 Proyecto Automatización con Selenium
+Este proyecto utiliza Python + Selenium para automatizar tareas en un navegador Chrome. Además, se incluye la configuración para ejecutar el script automáticamente mediante el Programador de Tareas de Windows Server.
